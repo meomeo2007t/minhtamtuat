@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Lỗi #1 đã sửa: trang trước đó thiếu phần tử title -->
+  <title>Thư viện ảnh tương tác</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+  <h1>Thư viện ảnh tương tác</h1>
+  <p class="intro">Rê chuột hoặc dùng phím Tab để di chuyển qua từng ảnh thu nhỏ bên dưới — ảnh lớn phía trên sẽ tự động cập nhật theo.</p>
+
+  <section id="mainPhotoSection">
+    <!-- Lỗi #3 đã sửa: không nhảy cấp tiêu đề — dùng h2 ngay sau h1 -->
+    <h2>Ảnh xem lớn</h2>
+    <img id="displayedPhoto" src="https://picsum.photos/id/10/700/500" alt="Rừng thông trong sương sớm, ảnh đang được chọn để xem lớn">
+  </section>
+
+  <section id="thumbWrapper">
+    <h2>Ảnh thu nhỏ</h2>
+    <div class="thumbs">
+      <img class="thumb" src="https://picsum.photos/id/10/150/150" alt="Rừng thông trong sương sớm" data-full="https://picsum.photos/id/10/700/500">
+      <img class="thumb" src="https://picsum.photos/id/28/150/150" alt="Con đường mòn giữa cánh đồng cỏ xanh" data-full="https://picsum.photos/id/28/700/500">
+      <!-- Lỗi #2 đã sửa: ảnh thứ ba trước đó thiếu thuộc tính alt -->
+      <img class="thumb" src="https://picsum.photos/id/29/150/150" alt="Bờ biển đá với sóng vỗ vào ban ngày" data-full="https://picsum.photos/id/29/700/500">
+      <img class="thumb" src="https://picsum.photos/id/37/150/150" alt="Hồ nước tĩnh lặng phản chiếu núi" data-full="https://picsum.photos/id/37/700/500">
+      <img class="thumb" src="https://picsum.photos/id/48/150/150" alt="Cầu gỗ nhỏ bắc qua dòng suối" data-full="https://picsum.photos/id/48/700/500">
+      <img class="thumb" src="https://picsum.photos/id/76/150/150" alt="Hoàng hôn cam trên mặt biển" data-full="https://picsum.photos/id/76/700/500">
+    </div>
+  </section>
+
+  <script src="js/app.js"></script>
+</body>
+
+</html>
